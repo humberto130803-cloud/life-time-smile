@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+
+  --color-navy-950: #071a2b;
+  --color-navy-900: #0c2d48;
+  --color-navy-800: #103d62;
+  --color-navy-700: #154f7e;
+  --color-navy-600: #1b6299;
+
+  --color-sky-600: #2196d4;
+  --color-sky-500: #38aee6;
+  --color-sky-400: #5cc2f0;
+  --color-sky-300: #85d4f5;
+  --color-sky-200: #afe3f9;
+  --color-sky-100: #d7f1fc;
+  --color-sky-50: #eef8fe;
+
+  --color-ice: #f4f9fd;
+  --color-ice-dark: #e4eff7;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ice);
+  }
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-ice);
+    color: #1a1a2e;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
